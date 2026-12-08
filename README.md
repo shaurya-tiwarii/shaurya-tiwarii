@@ -26,8 +26,11 @@ Right now I'm deep in **QueryPilot** and **AURA**, both in active development an
 ## What I am building
 
 
+- **[AURA](https://github.com/shaurya-tiwarii/aura)** ([live demo](https://aura-frontend-liart.vercel.app/)), my major project: an AI search-visibility and content-intelligence platform for small businesses. The pipeline is crawl, recommend, generate, verify, publish, with human approval before anything goes live. *(Python/FastAPI + Next.js)*
+- **[AirAuth](https://github.com/shaurya-tiwarii/airauth)** ([live demo](https://airauth-web.vercel.app/)), air-signature biometric authentication and document signing: draw a gesture in the air and it is matched on shape and motion behavior. *(FastAPI + React)*
+- **[Folio](https://github.com/shaurya-tiwarii/folio)** ([live demo](https://folio-nm0e.onrender.com)), document Q&A with real RAG: upload a PDF, DOCX, or TXT file and get answers grounded in the document, with source chunks shown. *(Python + ChromaDB)*
+- **[Interview Coach](https://github.com/shaurya-tiwarii/interview-coach)** ([live demo](https://interview-coach-1ej3.onrender.com)), AI mock interviews with local speech transcription, LLM scoring, and speech analytics. *(FastAPI + Whisper)*
 - **[QueryPilot](https://github.com/shaurya-tiwarii/querypilot)**, natural-language SQL analytics. Ask a question in plain English, get SQL + results from Postgres. FastAPI + Gemini text-to-SQL with strict read-only guardrails *(MVP in progress)*.
-- **AURA (AI Unified Reach Assistant)**, my major project: an AI search-visibility and content-intelligence platform for small businesses. The pipeline is crawl, recommend, generate, verify, publish, with human approval before anything goes live. *(Python/FastAPI + Next.js, in progress)*
 
 
 ## Stack
